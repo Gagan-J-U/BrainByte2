@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainByte</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 BrainByte</h1>
+      <div class="theme-toggle" id="themeToggle">
+        <span class="theme-icon">🌙</span>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="summarize">Summarize</button>
+      <button class="tab-btn" data-tab="quiz">Quiz</button>
+      <button class="tab-btn" data-tab="chat">Chat</button>
+    </div>
+
+    <div class="tab-content active" id="summarize-tab">
+      <div class="input-section">
+        <button class="btn btn-primary" id="selectTextBtn">
+          Select Text from Page
+        </button>
+        <button class="btn btn-secondary" id="openStudyPageBtn">
+          Open in Study Page
+        </button>
+      </div>
+      <div id="summaryResult" class="result-box"></div>
+    </div>
+
+    <div class="tab-content" id="quiz-tab">
+      <div class="input-section">
+        <button class="btn btn-primary" id="selectTextQuizBtn">
+          Select Text from Page
+        </button>
+        <button class="btn btn-secondary" id="openQuizStudyPageBtn">
+          Open in Study Page
+        </button>
+      </div>
+      <div id="quizResult" class="result-box"></div>
+    </div>
+
+    <div class="tab-content" id="chat-tab">
+      <div class="chat-container" id="chatContainer">
+        <div class="chat-messages" id="chatMessages"></div>
+      </div>
+      <div class="chat-input-container">
+        <input type="text" id="chatInput" placeholder="Ask me anything..." />
+        <button class="btn btn-primary" id="chatSendBtn">Send</button>
+      </div>
+    </div>
+
+    <div class="status" id="status"></div>
+  </div>
+
+
+
+</html></body>n  <script src="popup.js"></script>

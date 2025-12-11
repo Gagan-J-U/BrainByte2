@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainByte Study Page</title>
+  <link rel="stylesheet" href="study.css">
+</head>
+<body>
+  <div class="study-container">
+    <header class="study-header">
+      <div class="header-content">
+        <h1>🧠 BrainByte Study Session</h1>
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle">
+            <span class="theme-icon">🌙</span>
+          </button>
+        </div>
+      </div>
+      <div class="section-info" id="sectionInfo">
+        <div class="info-item">
+          <span class="info-label">Source:</span>
+          <a href="#" id="sourceUrl" target="_blank" class="info-value"></a>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Created:</span>
+          <span id="timestamp" class="info-value"></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="loading-overlay" id="loadingOverlay">
+      <div class="loading-spinner"></div>
+      <p>Generating content...</p>
+    </div>
+
+    <main class="study-content">
+      <div class="summary-panel">
+        <div class="panel-header">
+          <h2>📝 Summary</h2>
+          <button class="btn btn-secondary" id="regenerateSummary">Regenerate</button>
+        </div>
+        <div class="panel-body" id="summaryContent"></div>
+      </div>
+
+      <div class="quiz-panel">
+        <div class="panel-header">
+          <h2>📋 Quiz</h2>
+          <button class="btn btn-primary" id="submitQuiz" style="display: none;">Submit Quiz</button>
+        </div>
+        <div class="panel-body" id="quizContent"></div>
+        
+        <div class="results-section" id="resultsSection" style="display: none;">
+          <h3>Results</h3>
+          <div class="score-display" id="scoreDisplay"></div>
+          <div class="topic-analysis" id="topicAnalysis"></div>
+        </div>
+
+        <div class="recommendations-section" id="recommendationsSection" style="display: none;">
+          <h3>🎯 Recommended Study Path</h3>
+          <p class="recommendation-note">
+            These recommendations use <strong>Best-First Search</strong> algorithm over a topic graph,
+            considering your weakness and topic difficulty.
+          </p>
+          <ol class="recommendation-list" id="recommendationList"></ol>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="study.js"></script>
+</body>
+</html>
